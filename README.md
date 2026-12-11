@@ -78,8 +78,13 @@ connection anyway.
 Needs JDK 17 and Android SDK 34.
 
 ```bash
+gradle wrapper --gradle-version 8.7 --distribution-type bin
 ./gradlew assembleDebug
 ```
+
+The first command writes the Gradle wrapper jar. The wrapper scripts are in the
+repo, but the jar is not stored in Git. Android Studio does this step for you
+when you open the project.
 
 The APK is at `app/build/outputs/apk/debug/app-debug.apk`. Install it with:
 
@@ -92,8 +97,7 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 GitHub Actions builds the debug APK on every push to `main` and on every pull
 request. Open the
 [Actions page](https://github.com/adedokunjudah1/audio-link/actions), pick the
-newest run, and download `audiolink-debug-apk` from **Artifacts**. The workflow
-also checks that the Gradle wrapper is valid.
+newest run, and download `audiolink-debug-apk` from **Artifacts**.
 
 ## Tech stack
 
