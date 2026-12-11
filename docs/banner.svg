@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Audio Link: phone A sends the sound to phone B over Wi-Fi">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="55%" stop-color="#132340"/>
+      <stop offset="100%" stop-color="#1B3A6B"/>
+    </linearGradient>
+    <linearGradient id="screenA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2F6FED"/>
+      <stop offset="100%" stop-color="#1A3E8F"/>
+    </linearGradient>
+    <linearGradient id="screenB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22C58B"/>
+      <stop offset="100%" stop-color="#12795A"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+
+  <!-- title -->
+  <text x="600" y="86" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif"
+        font-size="46" font-weight="700" fill="#FFFFFF" letter-spacing="1">Audio Link</text>
+  <text x="600" y="120" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif"
+        font-size="19" fill="#9FB6D6">Play the picture on one phone. Play the sound on the other.</text>
+
+  <!-- phone A -->
+  <g transform="translate(180,150)">
+    <rect x="0" y="0" width="120" height="140" rx="16" fill="#E8EEF7" opacity="0.12"/>
+    <rect x="8" y="10" width="104" height="120" rx="10" fill="url(#screenA)"/>
+    <rect x="30" y="34" width="60" height="34" rx="4" fill="#FFFFFF" opacity="0.85"/>
+    <path d="M40 94h6l8-7v22l-8-7h-6z" fill="#FFFFFF"/>
+    <path d="M58 88a10 10 0 0 1 0 14" stroke="#FFFFFF" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <path d="M63 83a16 16 0 0 1 0 24" stroke="#FFFFFF" stroke-width="2.4" fill="none" stroke-linecap="round" opacity="0.6"/>
+    <text x="60" y="126" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif"
+          font-size="10" fill="#FFFFFF" opacity="0.9">PHONE A</text>
+  </g>
+
+  <!-- waves -->
+  <g stroke="#6FA8FF" fill="none" stroke-linecap="round" filter="url(#glow)">
+    <path d="M340 200c28-30 60-30 88 0" stroke-width="4" opacity="0.95"/>
+    <path d="M366 216c18-18 40-18 58 0" stroke-width="4" opacity="0.75"/>
+    <path d="M392 232c9-9 20-9 29 0" stroke-width="4" opacity="0.55"/>
+  </g>
+  <g stroke="#5EE0AE" fill="none" stroke-linecap="round" filter="url(#glow)">
+    <path d="M872 200c-28-30-60-30-88 0" stroke-width="4" opacity="0.95"/>
+    <path d="M846 216c-18-18-40-18-58 0" stroke-width="4" opacity="0.75"/>
+    <path d="M820 232c-9-9-20-9-29 0" stroke-width="4" opacity="0.55"/>
+  </g>
+
+  <text x="600" y="212" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif"
+        font-size="14" fill="#9FB6D6">UDP · OPUS 48 kHz · 96 kbit/s</text>
+
+  <!-- phone B -->
+  <g transform="translate(900,150)">
+    <rect x="0" y="0" width="120" height="140" rx="16" fill="#E8EEF7" opacity="0.12"/>
+    <rect x="8" y="10" width="104" height="120" rx="10" fill="url(#screenB)"/>
+    <circle cx="60" cy="70" r="30" fill="none" stroke="#FFFFFF" stroke-width="2.5" opacity="0.55"/>
+    <circle cx="60" cy="70" r="18" fill="none" stroke="#FFFFFF" stroke-width="2.5" opacity="0.8"/>
+    <circle cx="60" cy="70" r="6" fill="#FFFFFF"/>
+    <text x="60" y="126" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif"
+          font-size="10" fill="#FFFFFF" opacity="0.9">PHONE B</text>
+  </g>
+</svg>
